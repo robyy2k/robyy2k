@@ -1,0 +1,24 @@
+# Roberth Raymond
+
+Operador de loja na Daiso Japan e estudante de tecnologia em São Luís (MA).
+No tempo livre, construo ferramentas para o meu próprio setup: drivers e
+interfaces para hardware sem suporte no Linux, launchers e controles para
+Android e automações para o dia a dia.
+
+## O que eu uso
+
+- **Linux** — CachyOS + Hyprland, self-hosting com Docker (Jellyfin, Samba, Cloudflare Tunnels)
+- **Python** — GTK4/Libadwaita, comunicação HID/USB (`hidraw`), automação
+- **Android** — apps e launchers personalizados, ADB
+- **Hardware** — engenharia reversa de protocolos de periféricos (EEPROM, checksums, HID feature reports)
+- **Estudando** — JavaScript, Godot e desenvolvimento de jogos 2D
+
+## Como trabalho
+
+Projetos nascem de um problema real meu, são testados no hardware de verdade
+e documentados com o que foi descoberto no caminho — inclusive os becos sem
+saída. Se funciona na minha máquina, o README explica como fazer funcionar na sua.
+
+## Contato
+
+- E-mail: roberthraymondd@gmail.com
