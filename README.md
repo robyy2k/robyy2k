@@ -25,6 +25,8 @@ saída. Se funciona na minha máquina, o README explica como fazer funcionar na 
 
 - **[Vickers Control](https://github.com/robyy2k/vickers-control)** — app GTK4 para controlar o mouse Fortrek Vickers 77246 no Linux (RGB, DPI, botões e perfis), com o protocolo SPCP19x descoberto e validado no hardware.
 
+- **[DroidBoost Web](https://github.com/robyy2k/droidboost-web)** — otimizador Android 1-clique direto no navegador via WebUSB/WebADB ([site ao vivo](https://robyy2k.github.io/droidboost-web/)): debloat seguro por marca, backup/restaurar e trava anti-bootloop, sem root.
+
 ## Contato
 
 - E-mail: roberthraymondd@gmail.com
