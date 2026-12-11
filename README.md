@@ -19,6 +19,10 @@ Projetos nascem de um problema real meu, são testados no hardware de verdade
 e documentados com o que foi descoberto no caminho — inclusive os becos sem
 saída. Se funciona na minha máquina, o README explica como fazer funcionar na sua.
 
+## Projetos
+
+- **[OUR SPACE](https://github.com/robyy2k/OUR_SPACE)** — app Flutter + Firebase (Android e Linux) para casais: casa 2D em pixel art com personagens vivos, níveis de sintonia, toque fantasma, trilha sonora com Spotify, assistente OUR AI, cofre privado de presentes, finanças e metas em tempo real.
+
 ## Contato
 
 - E-mail: roberthraymondd@gmail.com
