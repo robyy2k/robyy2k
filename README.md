@@ -23,6 +23,8 @@ saída. Se funciona na minha máquina, o README explica como fazer funcionar na 
 
 - **[OUR SPACE](https://github.com/robyy2k/OUR_SPACE)** — app Flutter + Firebase (Android e Linux) para casais: casa 2D em pixel art com personagens vivos, níveis de sintonia, toque fantasma, trilha sonora com Spotify, assistente OUR AI, cofre privado de presentes, finanças e metas em tempo real.
 
+- **[Vickers Control](https://github.com/robyy2k/vickers-control)** — app GTK4 para controlar o mouse Fortrek Vickers 77246 no Linux (RGB, DPI, botões e perfis), com o protocolo SPCP19x descoberto e validado no hardware.
+
 ## Contato
 
 - E-mail: roberthraymondd@gmail.com
