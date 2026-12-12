@@ -27,6 +27,8 @@ saída. Se funciona na minha máquina, o README explica como fazer funcionar na 
 
 - **[DroidBoost Web](https://github.com/robyy2k/droidboost-web)** — otimizador Android 1-clique no navegador via WebUSB/WebADB e em APK via Shizuku (sem PC) ([site ao vivo](https://robyy2k.github.io/droidboost-web/)): debloat seguro por marca, backup/restaurar e trava anti-bootloop, sem root.
 
+- **[Lil TV + Lil Controller](https://github.com/robyy2k/lil-tv)** — launcher estilo Apple TV (Liquid Glass) para o projetor HY320, com dock, showcase de filmes e monitoramento do aparelho; o **Lil Controller** é o controle remoto pelo celular (D-pad, mídia, teclado) via ADB, instalável escaneando o QR code direto na tela do projetor.
+
 ## Contato
 
 - E-mail: roberthraymondd@gmail.com
